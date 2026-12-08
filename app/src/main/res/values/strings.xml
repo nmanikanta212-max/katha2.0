@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Katha FM</string>
+    <string name="app_tagline">తెలుగు ఆడియో కథలు</string>
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_explore">అన్వేషణ</string>
+    <string name="nav_library">లైబ్రరీ</string>
+    <string name="nav_premium">ప్రీమియం</string>
+    <string name="vip_pass_title">VIP ఉచిత పాస్ అన్‌లాక్</string>
+    <string name="vip_pass_subtitle">పాస్‌వర్డ్ నమోదు చేసి అన్ని తెలుగు కథలను కాయిన్స్ లేకుండా ఉచితంగా వినండి</string>
+    <string name="notification_channel_updates_name">కొత్త ఎపిసోడ్ నోటిఫికేషన్లు</string>
+    <string name="notification_channel_updates_desc">కొత్త తెలుగు ఆడియో ఎపిసోడ్‌లు, ఆఫ్‌లైన్ డౌన్‌లోడ్‌లు మరియు VIP ఆఫర్ల అప్‌డేట్లు</string>
+    <string name="cd_play_episode">ఎపిసోడ్ ప్లే చేయండి</string>
+    <string name="cd_pause_episode">పాజ్ చేయండి</string>
+    <string name="cd_rewind_10">10 సెకన్లు వెనక్కి</string>
+    <string name="cd_forward_10">10 సెకన్లు ముందుకు</string>
+    <string name="cd_download_offline">ఆఫ్‌లైన్ డౌన్‌లోడ్</string>
+    <string name="cd_notifications">నోటిఫికేషన్లు</string>
+    <string name="cd_back">వెనక్కి</string>
+    <string name="cd_bookmark">బుక్‌మార్క్</string>
+</resources>

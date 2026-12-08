@@ -1,0 +1,6 @@
+{
+  "name": "Katha FM",
+  "description": "Telugu audio series and stories app featuring an intuitive audio player, offline playback, categorized story collections, VIP free pass unlock, push notifications, and secure payment checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
